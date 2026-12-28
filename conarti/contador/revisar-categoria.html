@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Revisar categoría · ConArti</title>
+<meta name="claude:search" content="Calculadora para contadores de Argentina: con ventas, local, luz y alquiler de 12 meses muestra la categoría de monotributo que corresponde, el tope usado y los avisos.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Nunito:wght@800;900&display=swap">
+<style>
+body{margin:0;background:#F5F8FD}
+a{color:#1F4FD8}a:hover{color:#12275A}
+input,button,select{font-family:Inter,system-ui,sans-serif}
+:focus-visible{outline:3px solid #5B8DEF;outline-offset:2px}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{text-align:left;padding:15px 14px;border-bottom:1px solid #E3EEFC;vertical-align:middle}
+.t thead th{font-size:14px;font-weight:600;color:#4A5B7C;padding-block:13px}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<p style="margin:0;background:#FDF0CC;color:#7A4E00;padding:10px 20px;text-align:center;font:600 15px/1.4 Inter,system-ui,sans-serif">Versión de prueba. Nada se guarda ni se envía. No pongas nombres ni CUIT. <a href="guia.html" style="color:#7A4E00">Cómo probarlo</a></p>
+<div style="min-height: 100vh; display: flex; flex-wrap: wrap; background: #F5F8FD; color: #12275A; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.5">
+<div style="flex: 1 1 220px; min-width: 0; background: #12275A; color: #FFFFFF; padding: 28px 18px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; align-items: center; gap: 12px"><img src="../img/logo.png" alt="" style="width: 40px; height: 40px; border-radius: 11px"><span style="font-family: Nunito, sans-serif; font-weight: 900; font-size: 25px">ConArti</span></div>
+<nav aria-label="Menú" style="display: flex; flex-direction: column; gap: 8px">
+<a href="clientes.html" aria-current="page" style="display: flex; align-items: center; gap: 14px; min-height: 46px; padding: 0 16px; border-radius: 16px; background: #1F4FD8; color: #FFFFFF; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-4 3-6 7-6s7 2 7 6"/></svg>Clientes</a>
+<a href="vencimientos.html" style="display: flex; align-items: center; gap: 14px; min-height: 46px; padding: 0 16px; border-radius: 16px; background: transparent; color: #FFFFFF; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Vencimientos</a>
+</nav>
+</div>
+<style>
+main{flex:999 1 560px;min-width:0;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:22px}
+h1,h2{margin:0;font-family:Nunito,sans-serif;font-weight:900;line-height:1.15}h1{font-size:34px}h2{font-size:20px;font-weight:800}
+main label{font-weight:600;min-width:0}main label input,main label select{box-sizing:border-box;display:block;width:100%;height:50px;margin-top:6px;padding:0 14px;border:2px solid #5B8DEF;border-radius:16px;background:#fff;color:#12275A;font:16px Inter,sans-serif}
+.fila{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}.car{background:#fff;border-radius:20px;padding:24px;box-sizing:border-box;min-width:0;display:flex;flex-direction:column;gap:18px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:16px}
+#res{border-radius:24px;padding:24px;background:#D5F0EA;color:#0B5A53}#res b{display:block;font:900 32px/1.15 Nunito,sans-serif}#res.at{background:#FDF0CC;color:#7A4E00}#res.mal{background:#FCE3DC;color:#96341F}
+.d{padding:12px 0;border-top:1px solid #E3EEFC;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center}.d strong{grid-row:1/3;grid-column:2;display:grid;place-items:center;min-width:44px;height:44px;padding:0 8px;box-sizing:border-box;border-radius:14px;background:#E3EEFC;font:900 19px Nunito,sans-serif}.d small{font-size:14px;color:#4A5B7C}
+#av{margin:0;padding-left:20px;display:grid;gap:8px}details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+</style>
+<main><div><h1>Revisar categoría</h1><p style="margin:4px 0 0;color:#4A5B7C">Poné los números de un cliente, sin nombre ni CUIT, y compará con los tuyos.</p></div>
+<div class="fila"><form class="car" id="f" style="flex:3 1 400px"><h2>Últimos 12 meses</h2><div class="g">
+<label>¿Qué hace?<select id="act"><option value="venta">Vende</option><option value="servicios">Da servicios</option></select></label><label>Categoría actual<select id="cat"><option>A</option><option>B</option><option>C</option><option>D</option><option selected>E</option><option>F</option><option>G</option><option>H</option><option>I</option><option>J</option><option>K</option></select></label><label>Mes en que empezó<input id="ini" inputmode="numeric" autocomplete="off" value="03/2024" maxlength="15"></label></div><div class="g"><label>Facturas ($)<input id="fac" inputmode="numeric" autocomplete="off" value="33.520.000" maxlength="15"></label><label>Notas de crédito ($)<input id="nc" inputmode="numeric" autocomplete="off" value="0" maxlength="15"></label><label>Ventas sin factura ($)<input id="sf" inputmode="numeric" autocomplete="off" value="80.000" maxlength="15"></label></div><div class="g"><label>Local (m²)<input id="m2" inputmode="numeric" autocomplete="off" value="45" maxlength="15"></label><label>Luz (kWh)<input id="kwh" inputmode="numeric" autocomplete="off" value="4.800" maxlength="15"></label><label>Alquiler ($)<input id="alq" inputmode="numeric" autocomplete="off" value="2.640.000" maxlength="15"></label></div>
+<details><summary>Otros datos, si los tenés&nbsp;<span aria-hidden="true">▾</span></summary><div class="g"><label>Producto más caro ($)<input id="pre" inputmode="numeric" autocomplete="off" value="" maxlength="15"></label><label>Compras y gastos ($)<input id="com" inputmode="numeric" autocomplete="off" value="" maxlength="15"></label><label>Entró en bancos ($)<input id="acr" inputmode="numeric" autocomplete="off" value="" maxlength="15"></label></div></details><p id="err" role="alert" style="margin:0;color:#96341F;font-weight:600"></p></form>
+<div style="flex:2 1 320px;min-width:0;display:flex;flex-direction:column;gap:20px"><div id="res" aria-live="polite"><b id="tit"></b><span id="sub"></span></div><div class="car"><h2>Categoría por cada dato</h2><div id="datos"></div></div><div class="car"><h2>Para tener en cuenta</h2><ul id="av"></ul></div></div></div>
+<p style="margin:0;color:#4A5B7C">Tabla vigente desde el 1 de agosto de 2026. Es una ayuda para el contador: la recategorización se confirma en ARCA.</p></main>
+</div>
+<script>
+{
+// ConArti: categoría y tope del monotributo.
+// Los importes se manejan en centavos con BigInt: nunca se usa coma flotante para plata.
+// Este archivo no guarda datos, no se conecta con ARCA y no decide exclusiones: avisa.
+
+/** "33600000", "33.600.000,50" o 33600000 → centavos. Rechaza lo que no sea un importe claro. */
+function aCentavos(v) {
+  if (typeof v === 'bigint') return v;
+  if (typeof v === 'number') {
+    if (!Number.isSafeInteger(v)) throw new Error('Los importes con centavos se pasan como texto.');
+    return BigInt(v) * 100n;
+  }
+  const s = String(v).trim().replace(/^\$\s*/, '');
+  const m = /^(-?)(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{1,2}))?$/.exec(s);
+  if (!m) throw new Error(`Importe no válido: "${v}"`);
+  const c = BigInt(m[2].replace(/\./g, '')) * 100n + BigInt((m[3] ?? '').padEnd(2, '0') || '0');
+  return m[1] ? -c : c;
+}
+
+/** Centavos → "$33.600.000" o "$108.267,51". */
+function aPesos(c) {
+  const n = c < 0n ? -c : c;
+  const cent = n % 100n;
+  const ent = String(n / 100n).replace(/\B(?=(\d{3})+$)/g, '.');
+  return `${c < 0n ? '−' : ''}$${ent}${cent ? ',' + String(cent).padStart(2, '0') : ''}`;
+}
+
+const fila = (cat, ingresos, m2, kwh, alquiler, servicios, venta) => ({
+  cat, ingresos: aCentavos(ingresos), m2, kwh, alquiler: aCentavos(alquiler),
+  cuota: { servicios: aCentavos(servicios), venta: aCentavos(venta) }
+});
+
+/** Tablas con fecha de vigencia. La de febrero de 2027 se agrega acá, sin tocar el resto. */
+const TABLAS = [{
+  desde: '2026-08-01',
+  precioMaximoVenta: aCentavos('716.840,77'),
+  categorias: [
+    fila('A', '12.009.410,45', 30, 3330, '2.792.886,15', '49.527,18', '49.527,18'),
+    fila('B', '17.595.182,74', 45, 5000, '2.792.886,15', '56.379,08', '56.379,08'),
+    fila('C', '24.670.494,31', 60, 6700, '3.816.944,41', '66.020,12', '64.530,58'),
+    fila('D', '30.628.651,43', 85, 10000, '3.816.944,41', '84.612,93', '82.564,81'),
+    fila('E', '36.028.231,33', 110, 13000, '4.841.002,66', '119.811,45', '108.267,51'),
+    fila('F', '45.151.659,41', 150, 16500, '4.841.002,66', '150.784,21', '129.930,65'),
+    fila('G', '53.995.798,87', 200, 20000, '5.771.964,69', '230.312,94', '158.815,05'),
+    fila('H', '81.924.660,37', 200, 20000, '8.378.658,45', '522.706,68', '317.895,01'),
+    fila('I', '91.699.761,90', 200, 20000, '8.378.658,45', '963.747,86', '474.992,78'),
+    fila('J', '105.012.519,20', 200, 20000, '8.378.658,45', '1.167.299,76', '580.793,69'),
+    fila('K', '126.610.838,75', 200, 20000, '8.378.658,45', '1.614.446,04', '702.103,24')
+  ]
+}];
+
+function tablaVigente(fecha, tablas = TABLAS) {
+  const t = tablas.filter((x) => x.desde <= fecha).sort((a, b) => (a.desde < b.desde ? 1 : -1))[0];
+  if (!t) throw new Error(`No hay tabla cargada para ${fecha}.`);
+  return t;
+}
+
+/** Facturas − notas de crédito + ventas sin factura. Toda venta suma, tenga factura o no. */
+function ingresosDelPeriodo({ facturas = 0n, notasCredito = 0n, sinFactura = 0n }) {
+  const nc = aCentavos(notasCredito);
+  if (nc < 0n) throw new Error('Las notas de crédito se cargan en positivo.');
+  return aCentavos(facturas) - nc + aCentavos(sinFactura);
+}
+
+/** Meses que se miran: hasta el 5 de febrero, enero a diciembre; hasta el 5 de agosto, julio a junio. */
+function proximaRecategorizacion(fecha) {
+  const [a, m, d] = fecha.split('-').map(Number);
+  if (m === 1 || (m === 2 && d <= 5)) return { limite: `${a}-02-05`, desde: `${a - 1}-01`, hasta: `${a - 1}-12` };
+  if (m < 8 || (m === 8 && d <= 5)) return { limite: `${a}-08-05`, desde: `${a - 1}-07`, hasta: `${a}-06` };
+  return { limite: `${a + 1}-02-05`, desde: `${a}-01`, hasta: `${a}-12` };
+}
+
+const mesesEntre = (ini, fin) => {
+  const [a, b] = [ini, fin].map((x) => x.split('-').map(Number));
+  return (b[0] - a[0]) * 12 + b[1] - a[1] + 1;
+};
+const requerida = (cats, campo, valor) => cats.find((c) => valor <= c[campo])?.cat ?? null;
+const porcentaje = (parte, total) => Number((parte * 10000n) / total) / 100;
+
+/**
+ * Revisa a un cliente. Devuelve la categoría por cada dato, la que corresponde, el tope usado y los avisos.
+ * estado: "seguis" | "subir" | "bajar" | "consulta" | "sin_tramite"
+ */
+function revisarCategoria(c, { fecha, tablas = TABLAS } = {}) {
+  if (!fecha) throw new Error('Falta la fecha del cálculo.');
+  if (!['venta', 'servicios'].includes(c.actividad)) throw new Error('La actividad es "venta" o "servicios".');
+  const tabla = tablaVigente(fecha, tablas), cats = tabla.categorias, K = cats.at(-1);
+  const actual = cats.find((x) => x.cat === c.categoriaActual);
+  if (!actual) throw new Error(`Categoría desconocida: ${c.categoriaActual}`);
+
+  const periodo = proximaRecategorizacion(fecha);
+  const meses = c.inicio ? Math.min(12, mesesEntre(c.inicio, periodo.hasta)) : 12;
+  const anualiza = meses >= 6 && meses < 12;
+  const anual = (v) => (anualiza ? (v * 12n + BigInt(meses) / 2n) / BigInt(meses) : v);
+
+  const ingresosReales = aCentavos(c.ingresos), alquilerReal = aCentavos(c.alquiler ?? 0);
+  if (ingresosReales < 0n || alquilerReal < 0n) throw new Error('Los importes no pueden ser negativos.');
+  for (const k of ['m2', 'kwh']) {
+    const v = c[k] ?? 0;
+    if (!Number.isFinite(v) || v < 0) throw new Error(`Dato no válido en ${k}.`);
+  }
+  const ingresos = anual(ingresosReales), alquiler = anual(alquilerReal);
+  const kwh = anualiza ? Math.round(((c.kwh ?? 0) * 12) / meses) : c.kwh ?? 0;
+
+  const porDato = {
+    ingresos: requerida(cats, 'ingresos', ingresos),
+    m2: c.superficieNoAplica ? 'no aplica' : requerida(cats, 'm2', c.m2 ?? 0),
+    kwh: requerida(cats, 'kwh', kwh),
+    alquiler: requerida(cats, 'alquiler', alquiler)
+  };
+  const orden = (x) => cats.findIndex((y) => y.cat === x);
+  const letras = Object.values(porDato).filter((x) => x !== 'no aplica');
+  const pasaK = letras.includes(null);
+  const corresponde = pasaK ? null : letras.reduce((a, b) => (orden(b) > orden(a) ? b : a));
+
+  const consulta = [], avisos = [];
+  if (pasaK) consulta.push('Un dato supera el máximo de la categoría K.');
+  if (c.actividad === 'venta' && c.precioMaximo != null && aCentavos(c.precioMaximo) > tabla.precioMaximoVenta)
+    consulta.push(`Vende un producto de más de ${aPesos(tabla.precioMaximoVenta)}.`);
+  if (c.comprasYGastos != null) {
+    const limite = (K.ingresos * (c.actividad === 'venta' ? 80n : 40n)) / 100n;
+    if (aCentavos(c.comprasYGastos) > limite) consulta.push(`Las compras y gastos superan ${aPesos(limite)}.`);
+  }
+  if (c.acreditaciones != null) {
+    const ac = aCentavos(c.acreditaciones);
+    if (ac > K.ingresos) consulta.push('Lo acreditado en bancos y billeteras supera el máximo de la K.');
+    else if (ac > ingresosReales) avisos.push('Entró más plata en bancos y billeteras que lo vendido. Revisar por qué.');
+  }
+  if ((c.actividades ?? 1) > 3) consulta.push('Tiene más de 3 actividades.');
+  if ((c.locales ?? 1) > 3) consulta.push('Tiene más de 3 locales.');
+  if (c.importaParaVender) consulta.push('Importa productos para vender.');
+
+  const usado = porcentaje(ingresosReales, actual.ingresos);
+  // Se compara con centavos exactos y no con el porcentaje redondeado.
+  const nivel = [100n, 90n, 80n].find((n) => (n === 100n ? ingresosReales > actual.ingresos : ingresosReales * 100n >= actual.ingresos * n));
+  if (nivel === 100n) avisos.push(`Pasó el tope de la ${actual.cat}.`);
+  else if (nivel) avisos.push(`Llegó al ${nivel}% del tope de la ${actual.cat}.`);
+  if (anualiza) avisos.push(`Tiene ${meses} meses de actividad: los datos se llevaron a 12 meses. Es una estimación.`);
+  const provisorio = !tablas.some((t) => t.desde === periodo.limite.slice(0, 8) + '01');
+  if (provisorio) avisos.push(`Resultado provisorio: falta cargar la tabla que rige desde ${periodo.limite.slice(5, 7)}/${periodo.limite.slice(0, 4)}.`);
+
+  let estado = 'seguis';
+  if (consulta.length) estado = 'consulta';
+  else if (meses < 6) { estado = 'sin_tramite'; avisos.push('Tiene menos de 6 meses de actividad: no se recategoriza todavía.'); }
+  else if (orden(corresponde) > orden(actual.cat)) estado = 'subir';
+  else if (orden(corresponde) < orden(actual.cat)) estado = 'bajar';
+
+  const final = estado === 'sin_tramite' ? actual.cat : corresponde;
+  return {
+    estado, categoriaActual: actual.cat, corresponde: final, porDato,
+    tope: actual.ingresos, ingresos: ingresosReales, usado, queda: actual.ingresos - ingresosReales,
+    cuotaActual: actual.cuota[c.actividad],
+    cuotaNueva: final ? cats[orden(final)].cuota[c.actividad] : null,
+    periodo, meses, estimado: anualiza, provisorio, avisos, consulta, tablaDesde: tabla.desde
+  };
+}
+
+/** Si repite el ritmo mensual indicado, primer mes en que los últimos 12 meses superan el tope. */
+function mesEnQuePasaElTope(ventas12, ritmo, tope) {
+  if (ventas12.length !== 12) throw new Error('Hacen falta los últimos 12 meses.');
+  const v = ventas12.map(aCentavos), r = aCentavos(ritmo), t = aCentavos(tope);
+  let suma = v.reduce((a, b) => a + b, 0n);
+  if (suma > t) return 0;
+  for (let i = 0; i < 12; i++) { suma += r - v[i]; if (suma > t) return i + 1; }
+  return null;
+}
+
+const $=i=>document.getElementById(i);
+const hoy=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const plata=['fac','nc','sf','alq','pre','com','acr'],num=['m2','kwh'];
+const miles=v=>{const d=v.replace(/\D/g,'').replace(/^0+(?=\d)/,'');return d.replace(/\B(?=(\d{3})+$)/g,'.')};
+const fmt=(id,v)=>{if(id==='ini'){const d=v.replace(/\D/g,'').slice(0,6);return d.length>2?d.slice(0,2)+'/'+d.slice(2):d}
+if(plata.includes(id)&&v.includes(',')){const [a,...b]=v.split(',');return (miles(a)||'0')+','+b.join('').replace(/\D/g,'').slice(0,2)}return miles(v)};
+const ver=()=>{try{$('err').textContent='';
+const m=/^(0[1-9]|1[0-2])\/((?:19|20)\d\d)$/.exec($('ini').value);if(!m||m[2]+'-'+m[1]>hoy().slice(0,7))throw new Error('Revisá el mes en que empezó: MM/AAAA.');
+const v=i=>$(i).value||'0',n=i=>Number(v(i).replace(/\./g,'')),o=i=>$(i).value?$(i).value:null;
+const ing=ingresosDelPeriodo({facturas:v('fac'),notasCredito:v('nc'),sinFactura:v('sf')});
+if(ing<0n)throw new Error('Las notas de crédito no pueden superar las ventas.');
+const r=revisarCategoria({actividad:$('act').value,categoriaActual:$('cat').value,inicio:m[2]+'-'+m[1],ingresos:ing,m2:n('m2'),kwh:n('kwh'),alquiler:v('alq'),precioMaximo:o('pre'),comprasYGastos:o('com'),acreditaciones:o('acr')},{fecha:hoy()});
+const T={seguis:['Sigue en '+r.corresponde,''],subir:['Le toca subir a '+r.corresponde,'at'],bajar:['Le toca bajar a '+r.corresponde,''],consulta:['Hay que revisarlo ya','mal'],sin_tramite:['Todavía no hace el trámite','']}[r.estado];
+$('tit').textContent=T[0];$('res').className=T[1];
+$('sub').textContent=(r.cuotaNueva?'Cuota: '+aPesos(r.cuotaNueva)+' por mes. ':'')+'Usó el '+String(r.usado).replace('.',',')+'% del tope de la '+r.categoriaActual+(r.queda>=0n?' y le quedan '+aPesos(r.queda)+'.':' y se pasó por '+aPesos(-r.queda)+'.');
+$('datos').replaceChildren(...[['Ventas',aPesos(ing),'ingresos'],['Local',v('m2')+' m²','m2'],['Luz',v('kwh')+' kWh','kwh'],['Alquiler','$'+v('alq'),'alquiler']].map(([a,b,k])=>{const d=document.createElement('div');d.className='d';const s=document.createElement('span'),q=document.createElement('small'),t=document.createElement('strong');s.textContent=a;q.textContent=b;t.textContent=r.porDato[k]??'Más de K';d.append(s,t,q);return d}));
+$('av').replaceChildren(...[...r.consulta,...r.avisos].map(x=>{const l=document.createElement('li');l.textContent=x;return l}));
+}catch(e){$('err').textContent=e.message;$('tit').textContent='Revisá los datos';$('sub').textContent='';$('res').className='at';$('datos').replaceChildren();$('av').replaceChildren()}};
+$('f').oninput=e=>{const c=e.target;if(c.tagName==='INPUT'){const x=fmt(c.id,c.value);if(x!==c.value){const fin=c.selectionStart===c.value.length,ds=c.value.slice(0,c.selectionStart).replace(/[^\d,]/g,'').length;c.value=x;if(!fin){let q=0,z=0;while(q<x.length&&z<ds){if(/[\d,]/.test(x[q]))z++;q++}c.setSelectionRange(q,q)}}}ver()};
+$('f').onsubmit=e=>e.preventDefault();ver();
+}
+</script>
+</body>
+</html>

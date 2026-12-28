@@ -1,68 +1,48 @@
 <!doctype html>
-<html lang="es-AR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Subir comprobantes · ConArti</title>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Subir archivos · ConArti</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Nunito:wght@800;900&display=swap">
-<style>
-body{margin:0;background:#F5F8FD}
-a{color:#1F4FD8}a:hover{color:#12275A}
-input,button,select{font-family:Inter,system-ui,sans-serif}
-:focus-visible{outline:3px solid #5B8DEF;outline-offset:2px}
-.t{border-collapse:separate;border-spacing:0;overflow:clip}
-.t th,.t td{text-align:left;padding:15px 14px;border-bottom:1px solid #E3EEFC;vertical-align:middle}
-.t thead th{font-size:14px;font-weight:600;color:#4A5B7C;padding-block:13px}
-.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
-[hidden]{display:none!important}
-</style>
-</head>
-<body>
-<p style="margin:0;background:#FDF0CC;color:#7A4E00;padding:10px 20px;text-align:center;font:600 15px/1.4 Inter,system-ui,sans-serif">Prototipo con datos de ejemplo. No escribas datos reales ni contraseñas. <a href="../" style="color:#7A4E00">Volver a ConArti</a></p>
-<div style="min-height: 100vh; display: flex; flex-wrap: wrap; background: #F5F8FD; color: #12275A; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.5">
+<style>body{margin:0;background:#F5F8FD}a{color:#1F4FD8}a:hover{color:#12275A}input,button,select,textarea{font-family:Inter,system-ui,sans-serif}
+:focus-visible{outline:3px solid #5B8DEF;outline-offset:2px}[hidden]{display:none!important}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}.t th,.t td{text-align:left;padding:13px 14px;border-bottom:1px solid #E3EEFC;vertical-align:middle}.t thead th{font-size:14px;font-weight:600;color:#4A5B7C}.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+.b1,.b2{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border:0;border-radius:16px;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;text-align:center;line-height:1.2}.b1{background:#1F4FD8;color:#fff}.b1:hover{color:#fff;background:#1a43b8}.b2{background:#E3EEFC;color:#12275A}
+.cli{display:grid;grid-template-columns:minmax(0,1.500fr) minmax(130px,.8fr) 210px;gap:8px 24px;align-items:center;background:#fff;border-radius:20px;padding:16px 20px}.cli b a,.cli b{font-size:18px}.cli p{margin:2px 0 0;color:#4A5B7C}
+.bar{height:12px;border-radius:6px;background:#E3EEFC;overflow:hidden}.bar i{display:block;height:100%;border-radius:6px}
+dialog{border:0;border-radius:24px;padding:26px;width:min(480px,calc(100vw - 32px));box-sizing:border-box;color:#12275A;font:16px/1.5 Inter,system-ui,sans-serif}dialog::backdrop{background:#12275A99}dialog textarea{box-sizing:border-box;width:100%;min-height:150px;margin:12px 0;padding:14px;border:2px solid #5B8DEF;border-radius:16px;font-size:16px;line-height:1.5;color:#12275A}
+@media(max-width:820px){.cli{grid-template-columns:minmax(0,1fr)}.cli .b1,.cli .b2{width:100%;box-sizing:border-box}}</style></head><body>
+<p style="margin:0;background:#FDF0CC;color:#7A4E00;padding:10px 20px;text-align:center;font:600 15px/1.4 Inter,system-ui,sans-serif">Prototipo con datos de ejemplo. No escribas datos reales ni contraseñas. <a href="guia.html" style="color:#7A4E00">Cómo probarlo</a></p>
+<div style="min-height:100vh;display:flex;flex-wrap:wrap;background:#F5F8FD;color:#12275A;font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.5">
 <div style="flex: 1 1 220px; min-width: 0; background: #12275A; color: #FFFFFF; padding: 28px 18px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; align-items: center; gap: 12px"><img src="../img/logo.png" alt="" style="width: 40px; height: 40px; border-radius: 11px"><span style="font-family: Nunito, sans-serif; font-weight: 900; font-size: 25px">ConArti</span></div>
 <nav aria-label="Menú" style="display: flex; flex-direction: column; gap: 8px">
-<a href="clientes.html" style="display: flex; align-items: center; gap: 14px; min-height: 46px; padding: 0 16px; border-radius: 16px; background: transparent; color: #FFFFFF; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-4 3-6 7-6s7 2 7 6"/></svg>Clientes</a>
-<a href="comprobantes.html" aria-current="page" style="display: flex; align-items: center; gap: 14px; min-height: 46px; padding: 0 16px; border-radius: 16px; background: #1F4FD8; color: #FFFFFF; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/></svg>Comprobantes</a>
+<a href="clientes.html" aria-current="page" style="display: flex; align-items: center; gap: 14px; min-height: 46px; padding: 0 16px; border-radius: 16px; background: #1F4FD8; color: #FFFFFF; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-4 3-6 7-6s7 2 7 6"/></svg>Clientes</a>
 <a href="vencimientos.html" style="display: flex; align-items: center; gap: 14px; min-height: 46px; padding: 0 16px; border-radius: 16px; background: transparent; color: #FFFFFF; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Vencimientos</a>
 </nav>
 </div>
-<div style="flex: 999 1 560px; min-width: 0; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px">
+<main style="flex:999 1 560px;min-width:0;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:20px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
-<div style="min-width: 0"><h1 style="margin: 0; font-family: Nunito, sans-serif; font-weight: 900; font-size: 34px; line-height: 1.15">Subir comprobantes</h1><p style="margin: 4px 0 0; color: #4A5B7C">Tienda Luna. El archivo sale de Mis Comprobantes, en ARCA.</p></div>
+<div style="min-width: 0"><h1 style="margin: 0; font-family: Nunito, sans-serif; font-weight: 900; font-size: 34px; line-height: 1.15">Subir archivos</h1><p style="margin: 4px 0 0; color: #4A5B7C">De todos tus clientes juntos. ConArti reconoce de quién es cada uno.</p></div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px"></div>
 </div>
-<div id="antes">
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
-<div style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 26px; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px"><h2 style="margin: 0; font-family: Nunito, sans-serif; font-weight: 800; font-size: 20px">Cómo bajar el archivo</h2><ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px"><li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 10px; background: #E3EEFC; font-family: Nunito, sans-serif; font-weight: 900">1</span><span>Entrá a ARCA con <strong>tu propia clave</strong> y elegí a tu cliente.</span></li><li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 10px; background: #E3EEFC; font-family: Nunito, sans-serif; font-weight: 900">2</span><span>Abrí Mis Comprobantes y después Emitidos.</span></li><li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 10px; background: #E3EEFC; font-family: Nunito, sans-serif; font-weight: 900">3</span><span>Elegí los últimos 12 meses y bajalo en Excel o CSV.</span></li></ol><p style="margin: 0; color: #4A5B7C">No le pidas la clave fiscal a tu cliente. Alcanza con que te autorice en ARCA.</p></div>
-<div style="flex: 2 1 420px; min-width: 0; min-height: 320px; box-sizing: border-box; border: 3px dashed #5B8DEF; border-radius: 24px; background: #E3EEFC; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 28px; text-align: center"><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#1F4FD8" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M7.500 8.500L12 4l4.500 4.500M4 14v5a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg><strong style="font-family: Nunito, sans-serif; font-weight: 900; font-size: 26px; line-height: 1.2">Arrastrá el archivo acá</strong><button type="button" style="min-height: 54px; padding: 0 26px; border: 0; border-radius: 18px; background: #1F4FD8; color: #FFFFFF; font-weight: 700; font-size: 17px; cursor: pointer">Elegir archivo</button><span style="color: #4A5B7C">Excel o CSV. En este prototipo se carga un ejemplo.</span></div>
-</div>
-</div>
-<div id="listo" hidden>
-<div style="display: flex; flex-direction: column; gap: 22px">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 16px"><div style="background: #FFFFFF; color: #12275A; border-radius: 20px; padding: 16px 20px"><div style="font-family: Nunito, sans-serif; font-weight: 900; font-size: 34px; line-height: 1.1">148</div><div style="font-weight: 600">leídos en el archivo</div></div><div style="background: #D5F0EA; color: #0B5A53; border-radius: 20px; padding: 16px 20px"><div style="font-family: Nunito, sans-serif; font-weight: 900; font-size: 34px; line-height: 1.1">24</div><div style="font-weight: 600">nuevos</div></div><div style="background: #E3EEFC; color: #12275A; border-radius: 20px; padding: 16px 20px"><div style="font-family: Nunito, sans-serif; font-weight: 900; font-size: 34px; line-height: 1.1">122</div><div style="font-weight: 600">ya estaban, no se suman</div></div><div style="background: #FDF0CC; color: #7A4E00; border-radius: 20px; padding: 16px 20px"><div style="font-family: Nunito, sans-serif; font-weight: 900; font-size: 34px; line-height: 1.1">2</div><div style="font-weight: 600">para revisar</div></div></div>
-<h2 style="margin: 0; font-family: Nunito, sans-serif; font-weight: 800; font-size: 20px">Para revisar</h2>
-<div style="overflow-x: auto; background: #FFFFFF; border-radius: 20px"><table class="t" style="width: 100%; min-width: 700px; table-layout: fixed; border-radius: 20px">
-<thead><tr><th scope="col" style="width: 30%; text-align: left">Comprobante</th><th scope="col" style="width: 12%; text-align: left">Fecha</th><th scope="col" style="width: 16%; text-align: right">Importe</th><th scope="col" style="width: 42%; text-align: left">Qué pasa</th></tr></thead>
+<div id="antes" style="display:flex;flex-direction:column;gap:20px"><div style="min-height:270px;box-sizing:border-box;border:3px dashed #5B8DEF;border-radius:24px;background:#E3EEFC;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:28px;text-align:center"><strong style="font:900 28px/1.2 Nunito,sans-serif">Arrastrá todos los archivos acá</strong><button type="button" class="b1" id="subir" style="min-height:54px;padding:0 26px">Elegir archivos</button><span style="color:#4A5B7C">Excel o CSV de Mis Comprobantes. En este prototipo se carga un ejemplo.</span></div>
+<details style="background: #FFFFFF; border-radius: 20px;padding:16px 22px"><summary style="cursor:pointer;font-weight:600;min-height:32px">Cómo bajarlos de ARCA</summary><ol style="margin:12px 0 0;padding-left:22px;display:grid;gap:8px"><li>Entrá a ARCA con <strong>tu propia clave</strong> y elegí a tu cliente.</li><li>Abrí Mis Comprobantes y después Emitidos.</li><li>Elegí los últimos 12 meses y bajalo en Excel o CSV.</li></ol><p style="margin:12px 0 0;color:#4A5B7C">No le pidas la clave fiscal a tu cliente. Alcanza con que te autorice en ARCA.</p></details></div>
+<div id="listo" hidden style="display:flex;flex-direction:column;gap:20px"><div id="cual" style="background:#FDF0CC;color:#7A4E00;border-radius:20px;padding:18px 22px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between"><div><strong>No sabemos de quién es "emitidos-5.csv"</strong><br>Tiene 7 comprobantes.</div><label for="quien" style="font-weight:600">Es de <select id="quien" style="min-height:48px;margin-left:6px;padding:0 12px;border:2px solid #7A4E00;border-radius:16px;background:#fff;color:#12275A;font-size:16px"><option value="">Elegí el cliente</option><option>Peluquería Sol</option><option>Clases Vera</option><option>Muebles Sur</option></select></label></div>
+<div style="overflow-x: auto; background: #FFFFFF; border-radius: 20px"><table class="t" style="width: 100%; min-width: 560px; table-layout: fixed; border-radius: 20px">
+<thead><tr><th scope="col" style="width: 30%; text-align: left">Cliente</th><th scope="col" style="width: 28%; text-align: left">Archivo</th><th scope="col" style="width: 18%; text-align: right">Nuevos</th><th scope="col" style="width: 24%; text-align: left">Estado</th></tr></thead>
 <tbody>
-<tr><th scope="row" style="text-align: left; font-weight: 600">Factura C 0003-00000412</th><td style="text-align: left">22/12</td><td style="text-align: right"><span style="white-space: nowrap">$186.000</span></td><td style="text-align: left">El importe no coincide con el que ya estaba cargado</td></tr>
-<tr><th scope="row" style="text-align: left; font-weight: 600">Nota de crédito C 0003-00000018</th><td style="text-align: left">23/12</td><td style="text-align: right"><span style="white-space: nowrap">− $45.000</span></td><td style="text-align: left">No está la factura que anula</td></tr>
-</tbody>
+<tr><th scope="row" style="text-align: left; font-weight: 600">Tienda Luna</th><td style="text-align: left">emitidos-1.csv</td><td style="text-align: right">24</td><td style="text-align: left"><span style="display: inline-block; padding: 4px 12px; border-radius: 14px; background: #D5F0EA; color: #0B5A53; font-weight: 600; font-size: 14px; white-space: nowrap">Listo</span></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 600">Taller Norte</th><td style="text-align: left">emitidos-2.csv</td><td style="text-align: right">31</td><td style="text-align: left"><span style="display: inline-block; padding: 4px 12px; border-radius: 14px; background: #D5F0EA; color: #0B5A53; font-weight: 600; font-size: 14px; white-space: nowrap">Listo</span></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 600">Kiosco Once</th><td style="text-align: left">emitidos-3.csv</td><td style="text-align: right">12</td><td style="text-align: left"><span style="display: inline-block; padding: 4px 12px; border-radius: 14px; background: #D5F0EA; color: #0B5A53; font-weight: 600; font-size: 14px; white-space: nowrap">Listo</span></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 600">Estudio Mora</th><td style="text-align: left">emitidos-4.xlsx</td><td style="text-align: right">9</td><td style="text-align: left"><span style="display: inline-block; padding: 4px 12px; border-radius: 14px; background: #D5F0EA; color: #0B5A53; font-weight: 600; font-size: 14px; white-space: nowrap">Listo</span></td></tr>
+<tr id="q5" hidden><th scope="row" id="qn" style="font-weight:600"></th><td>emitidos-5.csv</td><td style="text-align:right">7</td><td><span style="display: inline-block; padding: 4px 12px; border-radius: 14px; background: #D5F0EA; color: #0B5A53; font-weight: 600; font-size: 14px; white-space: nowrap">Listo</span></td></tr></tbody>
 </table></div>
-<div style="background: #FFFFFF; border-radius: 20px; padding: 22px 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px"><div><span style="color: #4A5B7C">Con los 24 nuevos, el tope usado pasa de 90% a</span><div style="font-family: Nunito, sans-serif; font-weight: 900; font-size: 38px; line-height: 1.15">93%</div><span style="color: #4A5B7C">Los 2 para revisar todavía no se suman.</span></div><div style="display: flex; flex-wrap: wrap; gap: 12px"><button type="button" style="min-height: 52px; padding: 0 22px; border: 0; border-radius: 18px; background: #E3EEFC; color: #12275A; font-weight: 700; font-size: 16px; cursor: pointer">Subir otro archivo</button><a href="ficha.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 22px; border-radius: 18px; background: #1F4FD8; color: #FFFFFF; font-weight: 700; font-size: 16px; text-decoration: none">Sumar 24 comprobantes</a></div></div>
-</div>
-</div>
-</div>
-</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="b1" id="sumar" href="clientes.html">Sumar 76 comprobantes</a><button type="button" class="b2" id="otro">Empezar de nuevo</button><span style="color:#4A5B7C">Los repetidos no se suman.</span></div></div>
+</main></div>
 <script>
 {
 const $=i=>document.getElementById(i);
-const a=$('antes'),b=$('listo');
-const ver=x=>{a.hidden=x;b.hidden=!x;scrollTo(0,0)};
-a.querySelector('button').onclick=()=>ver(true);b.querySelector('button').onclick=()=>ver(false);
+const ver=x=>{$('antes').hidden=x;$('listo').hidden=!x;$('quien').value='';elegir()};
+const elegir=()=>{const v=$('quien').value;$('cual').hidden=!!v;$('q5').hidden=!v;$('qn').textContent=v;$('sumar').textContent='Sumar '+(v?83:76)+' comprobantes'};
+$('quien').onchange=elegir;$('subir').onclick=()=>ver(true);$('otro').onclick=()=>ver(false);
 }
-</script>
-</body>
-</html>
+</script></body></html>
