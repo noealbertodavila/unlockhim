@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Entrar · ConArti</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Nunito:wght@800;900&display=swap">
+<style>
+body{margin:0;background:#F5F8FD}
+a{color:#1F4FD8}a:hover{color:#12275A}
+input,button{font-family:Inter,system-ui,sans-serif}
+:focus-visible{outline:3px solid #5B8DEF;outline-offset:2px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<p style="margin:0;background:#FDF0CC;color:#7A4E00;padding:10px 20px;text-align:center;font:600 15px/1.4 Inter,system-ui,sans-serif">Prototipo con datos de ejemplo. No escribas datos reales ni contraseñas. <a href="../" style="color:#7A4E00">Volver a ConArti</a></p>
+<div style="min-height: 100vh; display: flex; flex-wrap: wrap; background: #F5F8FD; color: #12275A; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.5">
+<div style="flex: 1 1 440px; min-width: 0; background: #1F4FD8; color: #FFFFFF; display: flex; flex-direction: column; gap: 24px; padding: 40px 48px 0; box-sizing: border-box; overflow: hidden">
+<div style="display: flex; align-items: center; gap: 12px"><img src="../img/logo.png" alt="" style="width: 48px; height: 48px; border-radius: 13px; border: 2px solid #FFFFFF"><span style="font-family: Nunito, sans-serif; font-weight: 900; font-size: 28px">ConArti</span></div>
+<h1 style="margin: 8px 0 0; font-family: Nunito, sans-serif; font-weight: 900; font-size: 44px; line-height: 1.08; max-width: 480px">Todos tus monotributistas, en una tabla</h1>
+<div style="flex: 1 1 380px; min-height: 380px; border-radius: 40px 40px 0 0; background: #BFD7F7; overflow: hidden; display: flex; justify-content: center"><img src="../img/arti.webp" alt="Arti, un contador animado de camisa celeste y chaleco azul" style="width: 340px; height: 649px; margin-top: 18px"></div>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; align-items: center; justify-content: center; padding: 48px 24px; box-sizing: border-box">
+<div style="width: 100%; max-width: 420px">
+<div id="paso1">
+<form style="display: flex; flex-direction: column; gap: 20px">
+<div><h2 style="margin: 0; font-family: Nunito, sans-serif; font-weight: 900; font-size: 34px; line-height: 1.15">Entrá a tu estudio</h2><p style="margin: 8px 0 0; color: #4A5B7C">Para contadores y contadoras.</p></div>
+<label for="mail" style="font-weight: 600">Email<input id="mail" type="text" readonly value="contador@ejemplo.com" style="display: block; box-sizing: border-box; width: 100%; height: 54px; margin-top: 6px; padding: 0 16px; border: 2px solid #5B8DEF; border-radius: 18px; background: #FFFFFF; color: #12275A; font-size: 16px"></label>
+<label for="clave" style="font-weight: 600">Contraseña de ConArti<input id="clave" type="text" readonly value="••••••••" style="display: block; box-sizing: border-box; width: 100%; height: 54px; margin-top: 6px; padding: 0 16px; border: 2px solid #5B8DEF; border-radius: 18px; background: #FFFFFF; color: #12275A; font-size: 16px"></label>
+<button type="submit" style="height: 54px; border: 0; border-radius: 18px; background: #1F4FD8; color: #FFFFFF; font-weight: 700; font-size: 17px; cursor: pointer">Continuar</button>
+<p style="margin: 0; padding: 14px 18px; border-radius: 18px; background: #FDF0CC; color: #7A4E00"><strong>No es la clave fiscal.</strong> ConArti nunca te la va a pedir, ni la tuya ni la de tus clientes.</p>
+</form>
+</div>
+<div id="paso2" hidden>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<div><h2 style="margin: 0; font-family: Nunito, sans-serif; font-weight: 900; font-size: 34px; line-height: 1.15">Confirmá que sos vos</h2><p style="margin: 8px 0 0; color: #4A5B7C">Escribí el código de 6 números de tu app de verificación.</p></div>
+<label for="codigo" style="font-weight: 600">Código<input id="codigo" inputmode="numeric" readonly value="123456" style="display: block; box-sizing: border-box; width: 100%; height: 72px; margin-top: 6px; padding: 0 16px; border: 2px solid #5B8DEF; border-radius: 18px; background: #FFFFFF; color: #12275A; font-family: Nunito, sans-serif; font-weight: 900; font-size: 34px; letter-spacing: 10px; text-align: center"></label>
+<a href="clientes.html" style="display: flex; align-items: center; justify-content: center; height: 54px; border-radius: 18px; background: #1F4FD8; color: #FFFFFF; font-weight: 700; font-size: 17px; text-decoration: none">Entrar</a>
+<button type="button" style="height: 48px; border: 0; border-radius: 18px; background: #E3EEFC; color: #12275A; font-weight: 700; font-size: 16px; cursor: pointer">Volver</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+{
+const $=i=>document.getElementById(i);
+const a=$('paso1'),b=$('paso2');
+a.querySelector('form').onsubmit=e=>{e.preventDefault();a.hidden=true;b.hidden=false};
+b.querySelector('button').onclick=()=>{b.hidden=true;a.hidden=false};
+}
+</script>
+</body>
+</html>
